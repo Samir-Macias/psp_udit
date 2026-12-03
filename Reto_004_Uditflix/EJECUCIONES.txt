@@ -1,0 +1,220 @@
+║         UDITFLIX - Gestor de Descargas Concurrentes   ║
+║           Límite: 3 operaciones simultáneas            ║
+╚════════════════════════════════════════════════════════╝
+
+
+════════════════════════════════════════════════════════════
+EJECUCIÓN 1
+════════════════════════════════════════════════════════════
+
+[INICIO] Enviando 7 tareas al pool...
+
+
+[ESPERANDO] Recopilando resultados...
+
+[ADQUIERE] logo-udit.svg adquiere una plaza (activas: 1/3)
+[ADQUIERE] portada-home.webp adquiere una plaza (activas: 2/3)
+[ADQUIERE] banner-estreno.jpg adquiere una plaza (activas: 3/3)
+[ESPERA] miniatura-01.webp está esperando una plaza (ocupadas: 3/3)
+[ESPERA] miniatura-02.webp está esperando una plaza (ocupadas: 3/3)
+[DESCARGA] banner-estreno.jpg comienza descarga (1800ms)
+[DESCARGA] portada-home.webp comienza descarga (1300ms)
+[DESCARGA] logo-udit.svg comienza descarga (700ms)
+[COMPLETA] logo-udit.svg descarga completada
+[LIBERA]  logo-udit.svg libera su plaza (activas: 2/3)
+[ADQUIERE] miniatura-01.webp adquiere una plaza (activas: 3/3)
+[DESCARGA] miniatura-01.webp comienza descarga (1000ms)
+[ESPERA] miniatura-02.webp está esperando una plaza (ocupadas: 3/3)
+[ESPERA] avatar-default.png está esperando una plaza (ocupadas: 3/3)
+[COMPLETA] portada-home.webp descarga completada
+[LIBERA]  portada-home.webp libera su plaza (activas: 2/3)
+[ADQUIERE] miniatura-02.webp adquiere una plaza (activas: 3/3)
+[DESCARGA] miniatura-02.webp comienza descarga (1500ms)
+[ESPERA] avatar-default.png está esperando una plaza (ocupadas: 3/3)
+[ESPERA] fondo-player.jpg está esperando una plaza (ocupadas: 3/3)
+[COMPLETA] miniatura-01.webp descarga completada
+[LIBERA]  miniatura-01.webp libera su plaza (activas: 2/3)
+[ADQUIERE] avatar-default.png adquiere una plaza (activas: 3/3)
+[ESPERA] fondo-player.jpg está esperando una plaza (ocupadas: 3/3)
+[DESCARGA] avatar-default.png comienza descarga (900ms)
+[COMPLETA] banner-estreno.jpg descarga completada
+[LIBERA]  banner-estreno.jpg libera su plaza (activas: 2/3)
+[ADQUIERE] fondo-player.jpg adquiere una plaza (activas: 3/3)
+[DESCARGA] fondo-player.jpg comienza descarga (1200ms)
+[COMPLETA] avatar-default.png descarga completada
+[LIBERA]  avatar-default.png libera su plaza (activas: 2/3)
+[COMPLETA] miniatura-02.webp descarga completada
+[LIBERA]  miniatura-02.webp libera su plaza (activas: 1/3)
+[COMPLETA] fondo-player.jpg descarga completada
+[LIBERA]  fondo-player.jpg libera su plaza (activas: 0/3)
+
+╔════════════════════════════════════════════════════════╗
+║                      RESUMEN FINAL                     ║
+╚════════════════════════════════════════════════════════╝
+
+📊 ESTADÍSTICAS DE EJECUCIÓN:
+   • Tareas enviadas:           7
+   • Tareas completadas:        7
+   • Máximo simultáneo alcanzado: 3
+   • Límite de capacidad:        3
+   • Estado:                   ✓ VÁLIDO
+
+📋 ESTADOS FINALES DE ASSETS:
+   • fondo-player.jpg          → Descargado
+   • miniatura-01.webp         → Descargado
+   • avatar-default.png        → Descargado
+   • miniatura-02.webp         → Descargado
+   • portada-home.webp         → Descargado
+   • banner-estreno.jpg        → Descargado
+   • logo-udit.svg             → Descargado
+
+✓ COMPROBACIÓN OBLIGATORIA:
+   ✓ El contador de operaciones activas NUNCA superó 3
+   ✓ Se cumplió el requisito de capacidad limitada
+
+
+════════════════════════════════════════════════════════════
+EJECUCIÓN 2
+════════════════════════════════════════════════════════════
+
+[INICIO] Enviando 7 tareas al pool...
+
+[ADQUIERE] portada-home.webp adquiere una plaza (activas: 1/3)
+[DESCARGA] portada-home.webp comienza descarga (1300ms)
+[ADQUIERE] logo-udit.svg adquiere una plaza (activas: 2/3)
+
+[ESPERANDO] Recopilando resultados...
+
+[ADQUIERE] banner-estreno.jpg adquiere una plaza (activas: 3/3)
+[DESCARGA] logo-udit.svg comienza descarga (700ms)
+[DESCARGA] banner-estreno.jpg comienza descarga (1800ms)
+[ESPERA] miniatura-01.webp está esperando una plaza (ocupadas: 3/3)
+[ESPERA] miniatura-02.webp está esperando una plaza (ocupadas: 3/3)
+[COMPLETA] logo-udit.svg descarga completada
+[LIBERA]  logo-udit.svg libera su plaza (activas: 2/3)
+[ADQUIERE] miniatura-01.webp adquiere una plaza (activas: 3/3)
+[DESCARGA] miniatura-01.webp comienza descarga (1000ms)
+[ESPERA] miniatura-02.webp está esperando una plaza (ocupadas: 3/3)
+[ESPERA] avatar-default.png está esperando una plaza (ocupadas: 3/3)
+[COMPLETA] portada-home.webp descarga completada
+[LIBERA]  portada-home.webp libera su plaza (activas: 2/3)
+[ADQUIERE] miniatura-02.webp adquiere una plaza (activas: 3/3)
+[ESPERA] avatar-default.png está esperando una plaza (ocupadas: 3/3)
+[DESCARGA] miniatura-02.webp comienza descarga (1500ms)
+[ESPERA] fondo-player.jpg está esperando una plaza (ocupadas: 3/3)
+[COMPLETA] miniatura-01.webp descarga completada
+[LIBERA]  miniatura-01.webp libera su plaza (activas: 2/3)
+[ADQUIERE] avatar-default.png adquiere una plaza (activas: 3/3)
+[ESPERA] fondo-player.jpg está esperando una plaza (ocupadas: 3/3)
+[DESCARGA] avatar-default.png comienza descarga (900ms)
+[COMPLETA] banner-estreno.jpg descarga completada
+[LIBERA]  banner-estreno.jpg libera su plaza (activas: 2/3)
+[ADQUIERE] fondo-player.jpg adquiere una plaza (activas: 3/3)
+[DESCARGA] fondo-player.jpg comienza descarga (1200ms)
+[COMPLETA] avatar-default.png descarga completada
+[LIBERA]  avatar-default.png libera su plaza (activas: 2/3)
+[COMPLETA] miniatura-02.webp descarga completada
+[LIBERA]  miniatura-02.webp libera su plaza (activas: 1/3)
+[COMPLETA] fondo-player.jpg descarga completada
+[LIBERA]  fondo-player.jpg libera su plaza (activas: 0/3)
+
+╔════════════════════════════════════════════════════════╗
+║                      RESUMEN FINAL                     ║
+╚════════════════════════════════════════════════════════╝
+
+📊 ESTADÍSTICAS DE EJECUCIÓN:
+   • Tareas enviadas:           7
+   • Tareas completadas:        7
+   • Máximo simultáneo alcanzado: 3
+   • Límite de capacidad:        3
+   • Estado:                   ✓ VÁLIDO
+
+📋 ESTADOS FINALES DE ASSETS:
+   • fondo-player.jpg          → Descargado
+   • miniatura-01.webp         → Descargado
+   • avatar-default.png        → Descargado
+   • miniatura-02.webp         → Descargado
+   • portada-home.webp         → Descargado
+   • banner-estreno.jpg        → Descargado
+   • logo-udit.svg             → Descargado
+
+✓ COMPROBACIÓN OBLIGATORIA:
+   ✓ El contador de operaciones activas NUNCA superó 3
+   ✓ Se cumplió el requisito de capacidad limitada
+
+
+════════════════════════════════════════════════════════════
+EJECUCIÓN 3
+════════════════════════════════════════════════════════════
+
+[INICIO] Enviando 7 tareas al pool...
+
+[ADQUIERE] portada-home.webp adquiere una plaza (activas: 1/3)
+[ADQUIERE] logo-udit.svg adquiere una plaza (activas: 2/3)
+
+[ESPERANDO] Recopilando resultados...
+
+[ADQUIERE] banner-estreno.jpg adquiere una plaza (activas: 3/3)
+[DESCARGA] logo-udit.svg comienza descarga (700ms)
+[DESCARGA] portada-home.webp comienza descarga (1300ms)
+[ESPERA] miniatura-01.webp está esperando una plaza (ocupadas: 3/3)
+[DESCARGA] banner-estreno.jpg comienza descarga (1800ms)
+[ESPERA] miniatura-02.webp está esperando una plaza (ocupadas: 3/3)
+[COMPLETA] logo-udit.svg descarga completada
+[LIBERA]  logo-udit.svg libera su plaza (activas: 2/3)
+[ADQUIERE] miniatura-01.webp adquiere una plaza (activas: 3/3)
+[DESCARGA] miniatura-01.webp comienza descarga (1000ms)
+[ESPERA] miniatura-02.webp está esperando una plaza (ocupadas: 3/3)
+[ESPERA] avatar-default.png está esperando una plaza (ocupadas: 3/3)
+[COMPLETA] portada-home.webp descarga completada
+[LIBERA]  portada-home.webp libera su plaza (activas: 2/3)
+[ADQUIERE] miniatura-02.webp adquiere una plaza (activas: 3/3)
+[DESCARGA] miniatura-02.webp comienza descarga (1500ms)
+[ESPERA] avatar-default.png está esperando una plaza (ocupadas: 3/3)
+[ESPERA] fondo-player.jpg está esperando una plaza (ocupadas: 3/3)
+[COMPLETA] miniatura-01.webp descarga completada
+[LIBERA]  miniatura-01.webp libera su plaza (activas: 2/3)
+[ADQUIERE] avatar-default.png adquiere una plaza (activas: 3/3)
+[DESCARGA] avatar-default.png comienza descarga (900ms)
+[ESPERA] fondo-player.jpg está esperando una plaza (ocupadas: 3/3)
+[COMPLETA] banner-estreno.jpg descarga completada
+[LIBERA]  banner-estreno.jpg libera su plaza (activas: 2/3)
+[ADQUIERE] fondo-player.jpg adquiere una plaza (activas: 3/3)
+[DESCARGA] fondo-player.jpg comienza descarga (1200ms)
+[COMPLETA] avatar-default.png descarga completada
+[LIBERA]  avatar-default.png libera su plaza (activas: 2/3)
+[COMPLETA] miniatura-02.webp descarga completada
+[LIBERA]  miniatura-02.webp libera su plaza (activas: 1/3)
+[COMPLETA] fondo-player.jpg descarga completada
+[LIBERA]  fondo-player.jpg libera su plaza (activas: 0/3)
+
+╔════════════════════════════════════════════════════════╗
+║                      RESUMEN FINAL                     ║
+╚════════════════════════════════════════════════════════╝
+
+📊 ESTADÍSTICAS DE EJECUCIÓN:
+   • Tareas enviadas:           7
+   • Tareas completadas:        7
+   • Máximo simultáneo alcanzado: 3
+   • Límite de capacidad:        3
+   • Estado:                   ✓ VÁLIDO
+
+📋 ESTADOS FINALES DE ASSETS:
+   • fondo-player.jpg          → Descargado
+   • miniatura-01.webp         → Descargado
+   • avatar-default.png        → Descargado
+   • miniatura-02.webp         → Descargado
+   • portada-home.webp         → Descargado
+   • banner-estreno.jpg        → Descargado
+   • logo-udit.svg             → Descargado
+
+✓ COMPROBACIÓN OBLIGATORIA:
+   ✓ El contador de operaciones activas NUNCA superó 3
+   ✓ Se cumplió el requisito de capacidad limitada
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11.261 s
+[INFO] Finished at: 2026-12-03T17:57:50+01:00
+[INFO] ------------------------------------------------------------------------
