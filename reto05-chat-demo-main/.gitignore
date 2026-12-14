@@ -1,0 +1,11 @@
+# Compilación de Maven
+target/
+
+# Secretos: nunca se suben a Git
+.env
+.env.*
+!.env.example
+
+# Ruido del sistema y del editor
+*.log
+.idea/

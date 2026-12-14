@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Prueba del chat</title>
+</head>
+<body>
+  <h1>Prueba del chat WebSocket</h1>
+
+  <!-- 1. Tu nombre y el botón para conectarte -->
+  <input id="nombre" placeholder="Tu nombre" value="ana">
+  <button onclick="conectar()">Conectar</button>
+  <br><br>
+  <!-- 2. El mensaje y el botón para enviarlo -->
+  <input id="texto" placeholder="Escribe un mensaje">
+  <button onclick="enviar()">Enviar</button>
+
+  <!-- 3. Aquí se anota todo lo que pasa -->
+  <pre id="registro"></pre>
+
+  <script>
+    const SERVIDOR = "ws://localhost:8080";  // el servidor Java
+    const CONVERSACION = "con-general";
+    let ws;                                  // la conexión WebSocket
+
+    // Añade una línea al registro de la página
+    function anotar(texto) {
+      document.getElementById("registro").textContent += texto + "\n";
+    }
+
+    function conectar() {
+      ws = new WebSocket(SERVIDOR);
+
+      // Se ejecuta cuando la conexión se abre
+      ws.onopen = () => {
+        anotar("Conectado al servidor");
+        // Primer mensaje del protocolo: UNIRSE a la conversación
+        ws.send(JSON.stringify({
+          evento: "UNIRSE",
+          conversacionId: CONVERSACION,
+          usuarioId: document.getElementById("nombre").value
+        }));
+      };
+
+      // Se ejecuta cada vez que el servidor nos envía algo
+      ws.onmessage = (e) => anotar("Recibido: " + e.data);
+
+      ws.onerror = () => anotar("Error en la conexión");
+      ws.onclose = () => anotar("Conexión cerrada");
+    }
+
+    function enviar() {
+      if (ws && ws.readyState === WebSocket.OPEN) {
+        // Segundo mensaje del protocolo: ENVIAR un texto
+        ws.send(JSON.stringify({
+          evento: "ENVIAR",
+          conversacionId: CONVERSACION,
+          texto: document.getElementById("texto").value
+        }));
+      } else {
+        anotar("Primero pulsa Conectar");
+      }
+    }
+  </script>
+</body>
+</html>

@@ -24,3 +24,13 @@ Thumbs.db
 .env
 *.jks
 *.p12
+
+# Flutter build artifacts
+.dart_tool/
+build/
+
+# VSCode
+.vscode/
+
+# Node modules
+node_modules/
